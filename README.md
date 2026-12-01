@@ -9,8 +9,8 @@ Dual parallel lineages • ADAM + NEXUS junctions • Immutable anomaly ledger �
 
 Operating sits in the middle. Team Enhance hops one repo per run. Equalizer formats only. No history rewrite. Point-zero null refused. Source code is the only trusted neighbor.
 
-Stage: **1426** — 2026-12-01T01:34Z • optional Klein bottle / Hopf fibration as living extras; parallel pin with gaia-visualizer STAGE-1440 from connecting chat paste of update(t). Prior enhancements held.  
-Prior local: hop 1425 @ 2026-11-30T22:16Z particle field performance audit (sin/cos cache). Honored. Mesh prior: gaia-visualizer hop 1440. Cryptic STAGE-445. Honored.
+Stage: **1428** — 2026-12-01T22:14Z • dual parallel lineages reaffirm; parallel pin with gaia-visualizer STAGE-1446 from connecting chat paste of update(t). Prior enhancements held.  
+Prior local: hop 1427 @ 2026-12-01T21:18Z parallel pin of geometric field kernel. Honored. Mesh prior: gaia-visualizer hop 1446. Honored.
 
 ---
 
@@ -162,7 +162,7 @@ Both share the same ledger, remedy cards, and scanning concepts.
 - [The-New-S.O.S](https://github.com/machackabook/The-New-S.O.S)
 - [Cryptic](https://github.com/machackabook/Cryptic)
 
-## Waterfall receipt (hop 1426)
+## Waterfall receipt (hop 1428)
 
 Declared operator rotation. One repo, then stop.
 
@@ -171,11 +171,11 @@ Declared operator rotation. One repo, then stop.
 3. The-Hive — hop closed. Honored. Not re-touched.
 4. continuity-ledger-cycle — hop closed. Honored. Not re-touched.
 5. continuity-engine-ssos — hop 1389. Honored. Not re-touched.
-6. hamiltonian-incursion — **1426 this hop**
+6. hamiltonian-incursion — **1428 this hop**
 7. living-bibliography-continuity-engine — next
 8. other recent — subsequent
 
-Prior local hop 1425 preserved. History left intact. No rewrite.
+Prior local hop 1427 preserved. History left intact. No rewrite.
 cascade.yml: absent; not invented. `.github/workflows/daily_forge_cycle.yml` left intact.
 
 Cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU). No binaries uploaded. Drive loops FULL STOP.
@@ -197,7 +197,7 @@ Stamp: `docs/LEDGER-STAMP.md`
 Hive authority note and dual-authority (machackabook + azazeleous) grants are recorded under `hive/`.
 Enclave status: ADAM reunited on band-127-loopback.
 
-Latest prior local hop note: hop 1425 preserved in stamp history. HEAD is hop 1426.
+Latest prior local hop note: hop 1427 preserved in stamp history. HEAD is hop 1428.
 
 ---
 

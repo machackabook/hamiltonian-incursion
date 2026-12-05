@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/machackabook/hamiltonian-incursion/blob/main/integrations/neutronality/manifest.schema.json",
+  "title": "Neutronality Integration Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "project",
+    "repository",
+    "role",
+    "release",
+    "policy",
+    "canonical_runtime",
+    "symbolic_codec",
+    "interfaces",
+    "security",
+    "adam_gates",
+    "experimental",
+    "verification",
+    "created_utc"
+  ],
+  "properties": {
+    "schema": { "const": "neutronality.integration.v1" },
+    "project": { "const": "Neutronality Unified Mesh" },
+    "repository": { "const": "machackabook/hamiltonian-incursion" },
+    "role": { "const": "hamiltonian-geometry" },
+    "release": { "type": "string", "minLength": 1 },
+    "policy": { "type": "string", "minLength": 40 },
+    "canonical_runtime": { "const": "Azazeleous/CRYPTIC:integrations/neutronality" },
+    "symbolic_codec": { "const": "machackabook/ideal-enigma:integrations/neutronality" },
+    "interfaces": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_schema",
+        "allowed_event_types",
+        "local_api",
+        "event_transport",
+        "ledger",
+        "visual",
+        "ingest"
+      ],
+      "properties": {
+        "event_schema": { "const": "nexus.mesh.event.v1" },
+        "allowed_event_types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z][a-z0-9._-]{1,63}$" }
+        },
+        "local_api": { "const": "http://127.0.0.1:8787" },
+        "event_transport": { "type": "string", "pattern": "AES-256-GCM" },
+        "ledger": { "type": "string", "pattern": "hash chain" },
+        "visual": { "type": "string", "minLength": 10 },
+        "ingest": { "type": "string", "pattern": "base64 is encoding, not encryption" }
+      }
+    },
+    "security": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["default_bind", "remote_access", "credentials", "execution", "telemetry"],
+      "properties": {
+        "default_bind": { "const": "127.0.0.1 only" },
+        "remote_access": { "type": "string", "pattern": "disabled by default" },
+        "credentials": { "type": "string", "pattern": "never commit tokens or keys" },
+        "execution": { "type": "string", "pattern": "no arbitrary remote command or code execution" },
+        "telemetry": { "type": "string", "minLength": 10 }
+      }
+    },
+    "adam_gates": {
+      "type": "array",
+      "const": ["OBSERVE", "PROPOSE", "VALIDATE", "PROMOTE"]
+    },
+    "experimental": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 3 }
+    },
+    "verification": {
+      "type": "array",
+      "uniqueItems": true,
+      "contains": { "const": "unit tests" },
+      "minContains": 1
+    },
+    "created_utc": { "type": "string", "format": "date" }
+  }
+}

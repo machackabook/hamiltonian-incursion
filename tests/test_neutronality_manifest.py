@@ -4,6 +4,8 @@ import unittest
 from datetime import date
 from pathlib import Path
 
+from jsonschema import Draft202012Validator, FormatChecker
+
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST_PATH = ROOT / "integrations" / "neutronality" / "manifest.json"
 SCHEMA_PATH = ROOT / "integrations" / "neutronality" / "manifest.schema.json"
@@ -14,13 +16,26 @@ class NeutronalityManifestTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
         cls.schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+        Draft202012Validator.check_schema(cls.schema)
+        cls.validator = Draft202012Validator(
+            cls.schema,
+            format_checker=FormatChecker(),
+        )
+
+    def test_manifest_conforms_to_the_complete_json_schema(self):
+        errors = sorted(
+            self.validator.iter_errors(self.manifest),
+            key=lambda error: list(error.absolute_path),
+        )
+        self.assertEqual(
+            errors,
+            [],
+            "\n".join(error.message for error in errors),
+        )
 
     def test_manifest_is_valid_json_and_has_exact_top_level_contract(self):
         self.assertEqual(self.manifest["schema"], "neutronality.integration.v1")
-        self.assertEqual(
-            set(self.manifest),
-            set(self.schema["required"]),
-        )
+        self.assertEqual(set(self.manifest), set(self.schema["required"]))
         self.assertFalse(self.schema["additionalProperties"])
 
     def test_repository_identity_and_canonical_owners_are_pinned(self):

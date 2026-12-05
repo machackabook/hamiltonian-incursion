@@ -7,11 +7,13 @@ on:
     paths:
       - "integrations/neutronality/**"
       - "tests/test_neutronality_manifest.py"
+      - "requirements-test.txt"
       - ".github/workflows/neutronality-manifest-ci.yml"
   pull_request:
     paths:
       - "integrations/neutronality/**"
       - "tests/test_neutronality_manifest.py"
+      - "requirements-test.txt"
       - ".github/workflows/neutronality-manifest-ci.yml"
   workflow_dispatch:
 
@@ -27,6 +29,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned schema validator
+        run: python -m pip install --disable-pip-version-check --no-cache-dir -r requirements-test.txt
       - name: Validate manifest JSON
         run: |
           python -m json.tool integrations/neutronality/manifest.json > /dev/null

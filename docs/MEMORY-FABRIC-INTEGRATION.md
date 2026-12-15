@@ -1,6 +1,6 @@
 # hamiltonian-incursion ↔ GAIA Memory Fabric
 
-Status: federation contract staged on `feat/gaia-memory-fabric-federation-v2-20261209`.
+Status: declarative integration binding; central Memory Fabric v2 is merged in `machackabook/NEXUS-SENTINEL-LEDGER` main. Runtime transport remains disabled pending authenticated endpoint, scoped credentials and integration tests.
 
 ## Project role
 

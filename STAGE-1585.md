@@ -1,12 +1,13 @@
-# STAGE-1585 — cascade integrity refresh or env-check tree-gate continuation (2026-12-24T22:15Z)
+# STAGE-1585 — parallel pin with gaia-visualizer STAGE-1665; hold theta increment (0.01 + idx * 0.002) * gravityPull (2026-12-26T23:10Z)
 
-Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1584 holds numeral reaffirmation or HUD extension continuation.
-hamiltonian-incursion advanced to stage 1585 holding the parallel pin.
+hamiltonian-incursion advanced to stage 1585 holding the parallel pin with gaia-visualizer STAGE-1665.
 
 ## This hop
-- Cascade integrity refresh or env-check tree-gate continuation.
-- Numeral 137451921129154222 reaffirmed and locked.
+- Parallel pin of geometric field kernel update(t) from connecting chat.
+- Hold theta increment `(0.01 + this.idx * 0.002) * state.gravityPull` prior to major/minor.
 - Session paste remains four-case untouched (infinity / hamiltonian / triangular / torus).
+- Kernel held exactly from connecting chat paste.
+- Numeral 137451921129154222 reaffirmed and locked.
 - Prior living optimizations held and continued.
 - Daily forge cycle left intact. Paste not rewritten. No secrets. No device rooted.
 
@@ -66,12 +67,12 @@ update(t) {
 ```
 
 ## Enhancement this hop
-Cascade integrity refreshed. Env-check tree-gate continued against the pinned four-case kernel. Numeral 137451921129154222 reaffirmed and locked. Prior living optimizations held. Geometric kernel re-confirmed from connecting chat paste of update(t). Session paste remains strictly four-case and literal. Daily forge cycle left intact. No secrets. No device rooted.
+Parallel pin with gaia-visualizer STAGE-1665. Theta increment held. Numeral 137451921129154222 reaffirmed and locked. Geometric kernel re-confirmed from connecting chat paste of update(t). Session paste remains strictly four-case and literal. Daily forge cycle left intact. No secrets. No device rooted.
 
 ## Next stages compiled
 1. 1586 — parallel mesh sibling sync or adaptive metrics surface further expansion.
 2. 1587 — living path runtime extras further refinement or performance audit cycle.
-3. 1588 — numeral reaffirmation or HUD extension continuation.
+3. 1588 — cascade integrity refresh or env-check tree-gate continuation.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
-Connecting: following current chat paste of update(t). Parallel with gaia-visualizer STAGE-1644 and The-Hive STAGE-1434.
+Connecting: following current chat paste of update(t). Parallel with gaia-visualizer STAGE-1665 and mesh siblings.

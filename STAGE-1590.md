@@ -1,14 +1,15 @@
-# STAGE-1590 — hold torus/default tube radius shared by x/z only; y shared with infinity formula (2026-12-27T15:14Z)
+# STAGE-1590 — parallel pin with gaia-visualizer STAGE-1669 hold hamiltonian parametric free of minor/phi with y lift sin(t)*2 (2026-12-27T19:07Z)
 
-Connecting chat re-pasted the complete geometric field kernel `update(t)`. 
-hamiltonian-incursion advanced to stage 1590 as parallel pin with gaia-visualizer STAGE-1671 and Project-NexusCryptic STAGE-1295.
+Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1589 parallel with gaia-visualizer STAGE-1668.
+hamiltonian-incursion advanced to stage 1590.
 
 ## This hop
-- Hold torus/default case: Standard Toroidal Math; tube radius (major + minor * cos(phi)) shared by x and z only; y = minor * sin(phi) * sin(t * 0.5 + idx) shared with infinity formula.
+- Parallel hold of hamiltonian case: parametric mapping favoring vertex traversal over a spherical grid; hScale = major; x/z free of minor and phi; y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2).
 - Session paste remains four-case untouched (infinity / hamiltonian / triangular / torus).
 - Kernel held exactly from connecting chat paste of update(t).
 - Numeral 137451921129154222 reaffirmed and locked.
-- Paste not rewritten. No secrets. No device rooted. Daily forge cycle left intact.
+- Prior living optimizations held and continued. Daily forge cycle left intact. cascade.yml absent; not invented.
+- Paste not rewritten. No secrets. No device rooted.
 
 ## Session pin (paste not rewritten — remains four-case)
 The complete update(t) kernel as provided in the connecting chat is held exactly.
@@ -66,12 +67,12 @@ update(t) {
 ```
 
 ## Enhancement this hop
-Parallel pin holds the torus/default tube radius shared by x/z only; y shared with infinity formula. Session paste remains strictly four-case and literal. Phi remains external. Numeral 137451921129154222 reaffirmed and locked. No secrets. No device rooted. Daily forge left intact.
+Parallel hold of the hamiltonian parametric mapping free of minor and phi on x/z; y carries the sin(t)*2 lift. Session paste remains strictly four-case and literal. Prior holds continued. Daily forge left intact. Numeral 137451921129154222 reaffirmed and locked. No secrets. No device rooted.
 
 ## Next stages compiled
-1. 1591 — hold uniforms write order uTime then uGravity; theta step scaled by gravityPull.
-2. 1592 — hold major/minor pre-switch assignment; lerp alpha 0.05 session allocation.
-3. 1593 — mesh sibling pin reinforcement or cascade integrity hold.
+1. 1591 — parallel hold triangular modulo floor to 2π/3; y sector free of theta*5 ripple.
+2. 1592 — parallel hold torus/default tube radius shared by x/z only; y shared with infinity formula.
+3. 1593 — parallel hold lerp alpha 0.05 smooth interpolation to target geometry.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
-Connecting: following current chat paste of update(t). Parallel with gaia-visualizer and Project-NexusCryptic.
+Connecting: following current chat paste of update(t). Parallel with gaia-visualizer STAGE-1669 and mesh siblings.
